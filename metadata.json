@@ -1,0 +1,5 @@
+{
+  "name": "AI Communication Assistant",
+  "description": "An intelligent dashboard that uses AI to filter, prioritize, and generate responses for incoming communications, complete with an analytics overview.",
+  "requestFramePermissions": []
+}
